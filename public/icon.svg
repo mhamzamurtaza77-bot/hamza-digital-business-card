@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="96" y1="128" x2="416" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+  <rect x="20" y="20" width="472" height="472" rx="96" stroke="#1E293B" stroke-width="4"/>
+  <!-- Geometric HM Monogram -->
+  <path d="M116 156H158V232H222V156H264V356H222V270H158V356H116V156Z" fill="#F8FAFC"/>
+  <path d="M292 156H334L362 246L390 156H432V356H392V232L368 308H356L332 232V356H292V156Z" fill="url(#accentGrad)"/>
+</svg>

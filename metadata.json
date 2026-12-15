@@ -1,0 +1,6 @@
+{
+  "name": "Hamza Murtaza — AI & 3D Web App Studio Rate Card",
+  "description": "Standalone PWA Pricing & Rate Card for Hamza Murtaza — AI & 3D Web App Studio. Switch between USD and PKR and book directly via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
